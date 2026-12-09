@@ -1,0 +1,16 @@
+# Datasets pesados (no necesarios para el portfolio)
+Mercado inmobiliario/Datos/listings.csv.gz
+Mercado inmobiliario/Datos/listings.csv
+
+# Artefactos de entorno
+.ipynb_checkpoints/
+__pycache__/
+.RData
+.RDataTmp*
+.Rhistory
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
