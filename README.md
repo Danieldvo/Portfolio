@@ -13,6 +13,7 @@ El objetivo de este repositorio es mostrar trabajos aplicados que combinan ingen
   - Máster Universitario en Ciencia de Datos *(en curso)* – Universitat Oberta de Catalunya
   - Máster en Industria 4.0 (Smart Manufacturing, Big Data, IoT) – Universitat Oberta de Catalunya
   - Grado en Ingeniería Mecánica – Universidad Politécnica de Madrid
+- 🏅 Certificación: **[AWS Certified Cloud Practitioner](https://www.credly.com/badges/c372ecc9-644d-4f70-a803-27fe01922453/linked_in_profile)** (Amazon Web Services, 2026)
 - 🏭 Experiencia en implantación de **APS/MOM** (DELMIA ORTEMS) e integración con **ERP SAP** y **MES**.
 - 🌐 [LinkedIn](https://www.linkedin.com/in/danielvargaso/) | 📩 danidvo@gmail.com
 
