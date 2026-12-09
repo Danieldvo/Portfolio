@@ -40,9 +40,19 @@ El objetivo de este repositorio es mostrar trabajos aplicados que combinan ingen
 
 > Trabajo Fin de Máster (Industria 4.0): sistema de Business Intelligence para una línea de producción.
 
-- Integración de fuentes **ERP**, **MES** y **mantenimiento (MTTO)**.
+- Integración de fuentes **ERP (SAP)**, **MES (Mapex)**, **capa de control (PLC Rockwell)** y **mantenimiento (MTTO)**.
 - Cuadros de mando interactivos con KPIs de planta, OEE, paradas, productividad y calidad.
 - Modelado en estrella y medidas **DAX** en **Power BI**.
+- 🖼️ **[Ver capturas del dashboard y la arquitectura →](./Power%20BI#%EF%B8%8F-capturas)**
+
+### 🔸 4. Análisis de predicción RAM/RAMS — sector ferroviario
+
+> Análisis de Fiabilidad, Disponibilidad y Mantenibilidad (RAM) de un sistema de telemando/mando centralizado de transporte metropolitano, con **Isograph Reliability Workbench**.
+
+- Modelado del sistema mediante **Diagramas de Bloques de Fiabilidad (RBD)** y descomposición en subsistemas serie/paralelo.
+- Definición de modelos de fallo y cálculo de parámetros RAM: fiabilidad, mantenibilidad (MTTR) y disponibilidad global.
+- Identificación de debilidades de diseño y propuesta de parque de repuestos.
+- *Proyecto descrito de forma genérica; no se incluyen documentos ni datos del cliente por confidencialidad.*
 
 ---
 

@@ -31,6 +31,30 @@ El proyecto se basa en datos reales de una fábrica de encendedores con alta var
 
 ---
 
+## 🖼️ Capturas
+
+### Arquitectura del sistema (capa de control → MES → ERP → BI)
+Integración de la capa de control (PLC Rockwell), el **MES (Mapex)**, el **ERP/MRP (SAP)** y el sistema de **Business Intelligence (Power BI)** para el análisis del rendimiento de producción.
+
+![Arquitectura PLC/MES/ERP/BI](./images/01_arquitectura_plc_mes_erp_bi.png)
+
+### Integración de fuentes de datos (MES + ERP + Mantenimiento)
+Perfilado y obtención de datos desde MES (Mapex), ERP (SAP) y el registro de mantenimiento (MTTO).
+
+![Integración MES/ERP/MTTO](./images/02_integracion_mes_erp_mtto.png)
+
+### Dashboard — visualizaciones
+Gráficos de evolución, segmentadores temporales/máquina y matrices con formato condicional para la identificación de alertas.
+
+![Visualizaciones del dashboard](./images/03_dashboard_visualizaciones.png)
+
+### Modelado de datos — medidas DAX
+Medidas DAX para productividad, mermas, rechazos y KPIs de mantenimiento (MTTR, nº de incidencias).
+
+![Medidas DAX](./images/04_medidas_dax.png)
+
+---
+
 ## 🗂️ Estructura del Dashboard
 
 El informe Power BI contiene varias páginas temáticas:
